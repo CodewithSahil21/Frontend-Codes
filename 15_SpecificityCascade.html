@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Specificity</title>
+    <style>
+        /* This is a element selector specifity is 1 */
+        h1 {
+            color: aqua;
+        }
+        /* This is a class selector specifity is 10 */
+        
+        .red {
+            color: red;
+        }
+        /* This is a class selector specifity is 10 */
+        
+        .green {
+            color: green;
+        }
+        /* This is a class selector specifity is 10 */
+        
+        .blue {
+            color: blue;
+        }
+        /* This is a attribute selector specifity is 10 */
+        
+        [data-x="a"] {
+            color: blueviolet;
+        }
+        /* This is a class + element selector specifity is 1 + 10 = 11 */
+        
+        h1.red {
+            color: lightcoral;
+            
+        }
+        /* This is a class + impotant selector specifity is 10 + 10000 = 10010 */
+        .blue  {
+            color: blue !important;
+        }
+    </style>
+</head>
+
+<body>
+    <h1 class="red green blue" data-x="a">
+        CSS Cascade problem
+    </h1>
+    <!-- Here the order of the color is decided by the highest specificity in the style section for the 
+     1--universal --0
+     2--Element --1
+     3--Class or Attribute--10
+     4--ID--100
+     5--inline --1000
+     6--Important --10000
+     According to this data specificity is calculated and then browser decide which will be taken in consideration 
+      -->
+</body>
+
+</html>

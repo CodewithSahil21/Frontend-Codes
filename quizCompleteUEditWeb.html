@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ultra Edit</title>
+    <style>
+        .Logo {
+            width: 175px;
+        }
+
+        .switcheng {
+            width: 18px;
+
+            margin-left: 25px;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            margin-top: 15px;
+        }
+
+        .navinfo {
+            display: flex;
+            gap: 20px;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: rgb(84, 83, 83);
+
+            cursor: pointer;
+        }
+
+        .navinfo ul {
+            display: flex;
+        }
+
+        .navinfo li {
+            align-items: center;
+            display: flex;
+        }
+
+        li svg {
+            margin-top: 5px;
+        }
+
+        .heading h1 {
+            font-size: 45px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-weight: 420;
+            gap: 8px;
+            display: flex;
+            
+            align-content: center;
+            justify-content: center;
+        }
+
+        .heading span {
+            font-weight: bold;
+        }
+
+        div h2 {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-weight: normal;
+            /* text-align: center; */
+            margin: 0px 0px 0px 15px;
+            display: flex;
+            justify-content: center;
+            align-content: center;
+            font-size: 25px;
+        }
+
+        .download {
+            /* border: 2px solid lightskyblue; */
+            padding: 12px 17px 12px 17px;
+            cursor: pointer;
+            font-size: medium;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            /* text-align: center; */
+            color: white;
+            border-radius: 6px;
+            font-weight: bold;
+            background-color: #00b6d1;
+            margin: 0px 460px
+        }
+
+        .downbut {
+            text-align: center;
+            margin: 60px;
+        }
+
+        .downdet {
+            margin: 30px 0px 20px 280px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .span2 {
+            font-size: x-large;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            padding-bottom: 8px;
+        }
+
+        .container {
+            width: 65vw;
+            /* border: 1px solid; */
+            height: 140vh;
+            display: grid;
+            margin-left: 280px;
+            grid-template-rows: repeat(4, 1fr);
+            grid-template-columns: repeat(3, 1fr);
+            ;
+        }
+
+        .box {
+            /* border: 1px solid black; */
+            margin: 19px;
+            text-align: center;
+            padding: 19px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-weight: 720;
+            columns: #222;
+            background-color: #f9f9f9;
+            font-size: larger;
+        }
+
+        .boxes {
+            font-size: small;
+            margin: 20px;
+            font-weight: lighter;
+        }
+
+        a {
+            font-weight: 600;
+            margin: 5px;
+            font-size: small;
+            text-decoration: none;
+            border: 1px solid;
+            padding: 8px;
+            background-color: #5cb85c;
+            border-radius: 10px;
+        }
+
+        a:link {
+            color: white;
+        }
+
+        .box1 {
+            font-weight: 180;
+            margin: 10px;
+            font-size: x-small;
+        }
+
+        .box2 {
+            font-weight: 180;
+            font-size: xx-small;
+
+        }
+
+        .box3 {
+            font-weight: 180;
+            font-size: xx-small;
+
+        }
+        @media screen and (max-width : 1520px) {
+            .container{
+                display: grid;
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <div>
+            <img class="Logo" src="Background-2.png" alt="Ultraedit Logo">
+        </div>
+        <ul class="navinfo">
+            <li><span>Products</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path
+                        d="M6 9L11.2929 14.2929C11.6262 14.6262 11.7929 14.7929 12 14.7929C12.2071 14.7929 12.3738 14.6262 12.7071 14.2929L18 9"
+                        stroke="#141B34" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg></li>
+            <li><span>For Business</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path
+                        d="M6 9L11.2929 14.2929C11.6262 14.6262 11.7929 14.7929 12 14.7929C12.2071 14.7929 12.3738 14.6262 12.7071 14.2929L18 9"
+                        stroke="#141B34" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg></li>
+            <li><span>Resources</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path
+                        d="M6 9L11.2929 14.2929C11.6262 14.6262 11.7929 14.7929 12 14.7929C12.2071 14.7929 12.3738 14.6262 12.7071 14.2929L18 9"
+                        stroke="#141B34" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg></li>
+            <li><span>Academic linensing</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path
+                        d="M6 9L11.2929 14.2929C11.6262 14.6262 11.7929 14.7929 12 14.7929C12.2071 14.7929 12.3738 14.6262 12.7071 14.2929L18 9"
+                        stroke="#141B34" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg></li>
+            <li><span>Our company</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path
+                        d="M6 9L11.2929 14.2929C11.6262 14.6262 11.7929 14.7929 12 14.7929C12.2071 14.7929 12.3738 14.6262 12.7071 14.2929L18 9"
+                        stroke="#141B34" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg></li>
+
+            <li><span><img class="switcheng" src="1996.png" alt="Switch to English"></span></li>
+        </ul>
+    </nav>
+    <div class="heading">
+        <h1>
+
+            Download <span>UltraEdit</span> for Windows <img src="Reviews.png" alt="Reviews">
+        </h1>
+        <h2>Download and try UltraEdit before you buy it! This download includes the full Windows</h2>
+        <h2>version of the text editor.</h2>
+    </div>
+    <div class="downbut">
+        <div class="download">Download for Mac or Linux Version</div>
+    </div>
+    <div class="downdet"><span>
+            <img style="width: 55px; " src="Background-3.png" alt="UE Logo">
+        </span>
+        <span class="span2">Download UltraEdit</span>
+        <span class="span3">v2024.3.0.15 (released 2025-04-25) | Hotfix information </span>
+    </div>
+    <div class="container">
+        <div class="box">English
+            <div class="boxes">English</div><a href="ue_english_64.exe">Download 64-bit</a>
+            <div class="box1">SHA256</div>
+            <div class="box2">96281171482C8AB26C2B135C27EA9E426F183096A9CF37DB7B7FDE</div>
+            <div class="box3">B9A0F48DEE</div>
+        </div>
+
+        <div class="box">Deutsch
+
+            <div class="boxes">German</div><a href="ue_english_64.exe">Download 64-bit</a>
+            <div class="box1">SHA256</div>
+            <div class="box2">F710BF78A1948AA9DD9F7090192DA527097C05B9C483F455A05E9</div>
+            <div class="box3">3292D91AE27</div>
+        </div>
+        <div class="box">Italiano
+
+            <div class="boxes">Italian</div><a href="ue_english_64.exe">Download 64-bit</a>
+            <div class="box1">SHA256</div>
+            <div class="box2">B5B4C62F14CB578F01BCAA7210E5F05E416C36130CF7E8B3B96C19</div>
+            <div class="box3">4C9E7D4B21</div>
+        </div>
+        <div class="box">Español
+
+            <div class="boxes">Spanish</div><a href="ue_english_64.exe">Download 64-bit</a>
+            <div class="box1">SHA256</div>
+            <div class="box2">8A1477125636ABE0E0D540F52AB7F6C99A5F1E37BBA5AEC8EFABE5</div>
+            <div class="box3">3D633231B7</div>
+        </div>
+        <div class="box">français
+
+            <div class="boxes">French</div><a href="ue_english_64.exe">Download 64-bit</a>
+            <div class="box1">SHA256</div>
+            <div class="box2">7666F7481BF485A45ADE396FC2A10808D2285D05B4B713832CCF</div>
+            <div class="box3">AD45694F9D2D</div>
+        </div>
+        <div class="box">Português brasileiro
+
+            <div class="boxes">Brazilian Protuguese</div>
+            <a href="ue_english_64.exe">Download 64-bit</a>
+            <div class="box1">SHA256</div>
+            <div class="box2">029517243F00068F73193A81F3212C3256997AD51DA0B1414F8F12</div>
+            <div class="box3">BF9BDB53DC</div>
+        </div>
+        <div class="box">日本
+            <div class="boxes">Japanese</div><a href="ue_english_64.exe">Download 64-bit</a>
+            <div class="box1">SHA256</div>
+            <div class="box2">7041BB36B2068250962A1F27D74ECA93CEB67828B6963800AA1BB4</div>
+            <div class="box3">A8B33448AF</div>
+        </div>
+        <div class="box">한국어
+            <div class="boxes">Korean</div><a href="ue_english_64.exe">Download 64-bit</a>
+            <div class="box1">SHA256</div>
+            <div class="box2">5A719E02C8923ECA2AA889056C5B5899FE6E6CBD79B1851624244</div>
+            <div class="box3">DF0E7DFE17C</div>
+        </div>
+        <div class="box">华语
+            <div class="boxes">Chinese</div><a href="ue_english_64.exe">Download 64-bit</a>
+            <div class="box1">SHA256</div>
+            <div class="box2">220DCFE5B4FC303933674DB210E744AF8BEAE05275437D8CF3D89E</div>
+            <div class="box3">1A6CCB6E6C</div>
+        </div>
+        <div class="box">華語
+            <div class="boxes">Traditional Chinese</div>
+            <a href="ue_english_64.exe">Download 64-bit</a>
+            <div class="box1">SHA256</div>
+            <div class="box2">529939C05D041CDCAB72925500988C4C23E7C8EF0E7311E4CD25C</div>
+            <div class="box3">534F81AEB0F</div>
+        </div>
+    </div>
+</body>
+
+</html>

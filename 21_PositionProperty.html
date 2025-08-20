@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Position Property</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        .box {
+            width: 80vw;
+            height: 330px;
+            padding: 3px;
+            margin: 3px;
+            border: 2px solid black;
+        }
+
+        .box1 {
+            background-color: aqua;
+            position: sticky;
+            top: 0px;
+            height: 25vh;
+
+
+        }
+
+        .box2 {
+            background-color: aquamarine;
+            /* position:fixed ;
+            width: 60vw;
+            height: 250px; */
+
+            /* position: relative;
+            top: 30px;
+            left: 35px; */
+        }
+
+        .box3 {
+            background-color: rgb(92, 159, 217);
+
+
+        }
+
+        .box4 {
+            background-color: rgb(247, 247, 138);
+
+        }
+
+
+        .parent {
+            background-color: black;
+            border: 3px solid white;
+            margin: 36px;
+            padding: 97px;
+            position: absolute;
+
+        }
+    </style>
+</head>
+
+<body>
+    <div class="parent">
+
+        <div class="box box1"></div>
+        <div class="box box2"></div>
+        <div class="box box3"></div>
+        <div class="box box4"></div>
+
+    </div>
+</body>
+
+</html>

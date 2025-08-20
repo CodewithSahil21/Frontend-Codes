@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Selectors</title>
+    <style>
+        /* Element selector */
+         div {
+            color: red;
+        } 
+         /* Class selector */
+        .red {
+            color: red;
+        }
+        /* ID selector */
+        #green {
+            background-color: green;
+        }
+        /* Child selector */
+        div > p {
+            color: darkmagenta;
+        }
+        /* Decendant selector */
+        div p {
+            background-color: yellow;
+        }
+        /* Universal selector */
+        *{
+            margin: 10;
+            padding: 0;
+        }
+        /* Pseudo selector */
+        a:link{
+          color: rgb(56, 240, 62);
+        }
+        a:visited{
+            color: red;
+        }
+        a:hover{
+          background-color: brown;
+        }
+        a:active{
+            color: aqua;
+        }
+        p:first-child{
+            background-color: blanchedalmond;
+        }
+
+
+    </style>
+</head>
+
+<body>
+    <main>
+        <p>This is first</p>
+        <p>This is second</p>
+    </main>
+    <div class="red">
+        this is class format of div
+        <p>This is child of div</p>
+        <article>
+            <p>This is not a direct child of div this is under article</p>
+        </article>
+    </div>
+    <div id="green">
+        this is id format of div
+    </div>
+    <div>
+        <a target="_blank" href="https://www.google.com">Go to Google</a>
+    </div>
+
+
+</body>
+
+</html>

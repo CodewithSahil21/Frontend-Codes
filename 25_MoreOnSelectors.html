@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>More on CSS Selectors</title>
+    <style>
+        /* .box :first-child{
+            background-color: aqua;
+        }
+        .box::first-letter{
+            color: blue;
+        } */
+         /* .boxes *{
+            color: blue;
+            border: 2px solid rebeccapurple;
+         } */
+         /* This is grouping of selectors */
+         /* p, a, [data-color="sahil"]{
+             background-color: blueviolet;
+         } */
+          /* .boxes :nth-child(even){
+            color: aqua;
+          } */
+           .boxes :nth-last-child(2){
+            background-color: cadetblue;
+           }
+            .boxes::before {
+            content: "Sahil is good";
+            color: blue;
+        }
+
+        .boxes::after {
+            content: "I am also good";
+            color: red;
+        }
+
+        ::selection {
+            background-color: black;
+            color: aqua;
+        }
+
+        .box::first-letter {
+            color: peru;
+            font-size: 45px;
+        }
+
+        input::placeholder {
+            color: rgb(84, 84, 88);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="boxes">
+        <div class="box">Hey i am a box</div>
+        <div data-color="sahil"class ="box">Hey i am a box</div>
+        <div class="box">Hey i am a box</div>
+        <div class="box">Hey i am a box</div>
+        <input type="text" placeholder="Type your name here"> 
+    </div>
+</body>
+
+</html>

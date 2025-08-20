@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fonts</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+        /* This is imported from the google fonts we get this font import code from the site itself and whichever font we import we can use it by writing the font style and the name of the imported font as it is used the box class */
+
+        h1 {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-weight: 800;
+            font-size: xx-large;
+            font-style: italic;
+            line-height: 5px;
+            /*Here I have given all the nesscary function of font and as name suggest family is type of text, weight is boldness of text, size is size, style can be italic and obliqe but mostly used italic and concluding with the line height which give the line space between the lines   */
+        }
+
+        .text {
+            text-decoration-line: underline;
+            text-decoration-color: blue;
+            text-align: center;
+            text-decoration-style: wavy;
+            text-transform: uppercase;
+            text-decoration-thickness: 2.5px;
+            /* Here are all text function for underline is decoline, for line colour is colour used, alignment is align, underline style is deco style, for transform in uppercase lowercase and for first letter of word to be capital use capatalize and also we can control the thickness of the line by decothick */
+        }
+
+        .box {
+            border: 2px solid red;
+            font-family: poppins    ;
+            text-overflow: ellipsis;
+            width: 200px;
+            /* word-break: break-all; */
+            overflow: hidden;
+            /* This are some extra function border we already know overflow is used when the text cant be fit inside the box it is then used and word break as name suggest it break the word according to the box with continouation */
+            
+
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        <h1>All about fonts</h1>
+        <p class="text">Will give you all the function related to font in this file.</p>
+        <p class="box">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Officia illo sapiente dolor tenetur
+            voluptate reprehenderit ut laboriosam sequi aperiam, praesentium minima ducimus qui ratione, doloribus
+            aliquid atque tempora repellat explicabo? Earum cum ut nobis laboriosam!</p>
+    </div>
+</body>
+
+</html>
